@@ -2,7 +2,7 @@
 # sans être copié, et ne reste donc pas dans l'image finale.
 FROM node:26.15.1-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214 AS node
 
-FROM ghcr.io/captive-studio/ruby-ci:4.0.10@sha256:2ee023f811b5821502b10719648117d07334befe370b76b4214be4aec4f94e0c
+FROM ghcr.io/captive-studio/ruby-ci:4.0.10@sha256:1e7669e228cdb36000881dc0e0c716f019d1873ff0f5723e0b5c638ad67f77aa
 
 COPY --chown=circleci:circleci \
   images/rails-ci/Gemfile \
